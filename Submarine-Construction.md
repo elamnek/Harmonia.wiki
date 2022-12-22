@@ -1,0 +1,1 @@
+The submarine model is based on a Subs in Schools kit.
