@@ -15,3 +15,6 @@ Clink on the part name to view the description in the supplier's website
 [inertial measurement unit](https://littlebirdelectronics.com.au/products/adafruit-9-dof-absolute-orientation-imu-fusion-breakout-bno055)
 
 [laser range finder](https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D)
+
+[external pressure sensor](https://bluerobotics.com/store/sensors-sonars-cameras/sensors/bar02-sensor-r1-rp/)
+
