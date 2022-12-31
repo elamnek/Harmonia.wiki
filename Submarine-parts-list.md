@@ -6,5 +6,7 @@ Clink on the part name to view the description in the supplier's website
 
 [Real time clock](https://core-electronics.com.au/gravity-i2c-sd2405-rtc-module.html)
 
+[Leak sensors x2](https://core-electronics.com.au/grove-water-sensor-seeed-studio.html)
 
+[motor drivers x2](https://core-electronics.com.au/makerverse-motor-driver-2-channel.html)
 
