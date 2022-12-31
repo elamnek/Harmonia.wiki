@@ -4,4 +4,7 @@ The submarine model is based on a Subs in Schools kit. The following shows basic
 
 The design is based around a dual pressure hull connected by a tube with an air bag around it. The airbag is filled/emptied by the peristaltic pump which transfers air between the pressure hulls and the air bag. This process increases and decreases the buoyancy of the submarine, allowing it to adjust its depth in the water.
 
+![image](https://user-images.githubusercontent.com/25494253/210119774-7c8affb6-5ed1-4586-8fce-47fa45979353.png)
+
+
 ![image](https://user-images.githubusercontent.com/25494253/210119743-92edbe99-6432-4ec7-b589-709ccf04c5e3.png)
