@@ -1,6 +1,9 @@
 Clink on the part name to view the description in the supplier's website
 
 [Arduino (Bluno) Mega](https://core-electronics.com.au/bluno-mega-2560-a-bluetooth-4-0-micro-controller-compatible-with-arduino-mega.html)
+
+[Arduino Leondardo](https://www.jaycar.com.au/duinotech-leonardo-tiny-atmega32u4-development-board/p/XC4431)
+
 [SD card reader/writer](https://core-electronics.com.au/micro-sd-card-module-3-3-and-5v-compatible.html)
 
 [real time clock](https://core-electronics.com.au/gravity-i2c-sd2405-rtc-module.html)
@@ -16,4 +19,5 @@ Clink on the part name to view the description in the supplier's website
 [laser range finder](https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D)
 
 [external pressure sensor](https://bluerobotics.com/store/sensors-sonars-cameras/sensors/bar02-sensor-r1-rp/)
+
 
