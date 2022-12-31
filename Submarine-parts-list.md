@@ -4,6 +4,8 @@ Clink on the part name to view the description in the supplier's website
 
 [Arduino Leondardo](https://www.jaycar.com.au/duinotech-leonardo-tiny-atmega32u4-development-board/p/XC4431)
 
+[RF Transceiver](https://www.dfrobot.com/product-57.html)
+
 [SD card reader/writer](https://core-electronics.com.au/micro-sd-card-module-3-3-and-5v-compatible.html)
 
 [real time clock](https://core-electronics.com.au/gravity-i2c-sd2405-rtc-module.html)
