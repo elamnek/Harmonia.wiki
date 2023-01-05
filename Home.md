@@ -4,3 +4,5 @@ Welcome to the Harmonia wiki!
 
 [Operation of Harmonia submarine](https://github.com/elamnek/Harmonia/wiki/Operation)
 
+[Construction](https://github.com/elamnek/Harmonia/wiki/Submarine-construction)
+
