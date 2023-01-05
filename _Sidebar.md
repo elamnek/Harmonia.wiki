@@ -1,4 +1,8 @@
-1. Timeline
-2. System architecture
-3. Submarine construction
+[Overview](https://github.com/elamnek/Harmonia/wiki/Overview)
+
+[Operation of Harmonia submarine](https://github.com/elamnek/Harmonia/wiki/Operation)
+
+[Construction](https://github.com/elamnek/Harmonia/wiki/Submarine-construction)
+
+[Parts List](https://github.com/elamnek/Harmonia/wiki/Submarine-parts-list)
 
