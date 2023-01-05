@@ -7,9 +7,9 @@ The design is based around a dual pressure hull connected by a tube with an air 
 [[https://user-images.githubusercontent.com/25494253/210119774-7c8affb6-5ed1-4586-8fce-47fa45979353.png | height=300px]]
 
 
-![image](https://user-images.githubusercontent.com/25494253/210119743-92edbe99-6432-4ec7-b589-709ccf04c5e3.png)
+[[https://user-images.githubusercontent.com/25494253/210119743-92edbe99-6432-4ec7-b589-709ccf04c5e3.png | height=300px]]
 
 The outer hull has been painted a bright fluorescent yellow (for visibility) with control surfaces painted black to provide a contrast against the yellow:
  
-![IMG20230105154545](https://user-images.githubusercontent.com/25494253/210718691-60e19383-cf15-4011-816f-5516f8bf1cb1.jpg)
+[[https://user-images.githubusercontent.com/25494253/210718691-60e19383-cf15-4011-816f-5516f8bf1cb1.jpg | height=300px]]
 
