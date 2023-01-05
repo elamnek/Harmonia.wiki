@@ -1,4 +1,4 @@
-Welcome to the Harmonia wiki!
+## # ## ## Welcome to the Harmonia wiki!
 
 [Overview](https://github.com/elamnek/Harmonia/wiki/Overview)
 
