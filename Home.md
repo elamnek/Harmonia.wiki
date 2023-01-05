@@ -6,3 +6,4 @@ Welcome to the Harmonia wiki!
 
 [Construction](https://github.com/elamnek/Harmonia/wiki/Submarine-construction)
 
+[Parts List](https://github.com/elamnek/Harmonia/wiki/Submarine-parts-list)
