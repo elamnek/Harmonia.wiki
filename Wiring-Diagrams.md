@@ -1,1 +1,7 @@
-![image](https://user-images.githubusercontent.com/25494253/212439987-5ec07668-249a-4ec6-a8bb-901d50afc768.png)
+1. Arduino Mega Wiring
+
+![image](https://user-images.githubusercontent.com/25494253/212440070-26132df4-c872-4178-a071-be13207475dd.png)
+
+
+
+
