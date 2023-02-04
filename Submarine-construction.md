@@ -19,3 +19,6 @@ The pressure hulls fit together along with the air bag casing into a single unit
 
 [[https://user-images.githubusercontent.com/25494253/216792882-198a1cf2-1dcf-42e4-b26b-3a8627de4196.jpg | height=600px]]
 
+[[https://user-images.githubusercontent.com/25494253/216793093-3c4419a8-af8d-47f0-a9ff-f7b3e7d3802d.png | height=600px]]
+
+
