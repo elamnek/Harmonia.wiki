@@ -1,5 +1,5 @@
 
-![IMG20230129135955](https://user-images.githubusercontent.com/25494253/216792882-198a1cf2-1dcf-42e4-b26b-3a8627de4196.jpg)
+
 The submarine model is based on a Subs in Schools kit. The following shows basic elements of the kit along with some of the new components we have added (Arduino Mega, push-rod to move battery, peristaltic pump):
 
 ![image](https://user-images.githubusercontent.com/25494253/209228741-90fe5a88-611b-4141-866b-c86f8b1e7b3a.png)
@@ -14,4 +14,6 @@ The design is based around a dual pressure hull connected by a tube with an air 
 The outer hull has been painted a bright fluorescent yellow (for visibility) with control surfaces painted black to provide a contrast against the yellow:
  
 [[https://user-images.githubusercontent.com/25494253/210718691-60e19383-cf15-4011-816f-5516f8bf1cb1.jpg | height=300px]]
+
+[[(https://user-images.githubusercontent.com/25494253/216792882-198a1cf2-1dcf-42e4-b26b-3a8627de4196.jpg | height=300px]]
 
