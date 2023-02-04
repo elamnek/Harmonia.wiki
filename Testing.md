@@ -2,7 +2,7 @@ Swimming pool testing on 28/01/2023
 
 This testing involved:
 1. dive testing
-2. solid ballast adjustments
+2. validate weight/buoyancy estimates and make solid ballast adjustments
 3. confirmation of water tight pressure hull
 
 [[https://user-images.githubusercontent.com/25494253/216793145-43c53df5-00da-45eb-8c0d-99e07360d6ea.png | height=400px]]
@@ -11,7 +11,7 @@ This testing involved:
 
 Test Results:
 Once solid ballast in the form of large nuts and metal roads was added to fwd and aft sections, the submarine was able to dive and return to the surface. This process is slow due to the low pumping rate of the peristaltic pump (taking in the order of minutes rather than seconds). 
-After an hour or so of testing, the water ingress issue with the 3D printed parts caused the sub. weigh to increase and the air bag could no longer provide enough buoyancy to return the sub to surface. No leaks were detected by sensors, and visual check of inside of pressure hull showed that no water ingress was occurring.
+After an hour or so of testing, the water ingress issue with the 3D printed parts caused the sub. weigh to increase and the air bag could no longer provide enough buoyancy to return the sub to surface. Some of the solid ballast was removed to resolve this issue. No leaks were detected by sensors, and visual check of inside of pressure hull showed that no water ingress was occurring.
 
 Issues found:
 1. the non-solid 3D printed parts allow water ingress to fill voids which adds to weight of sub, may need to consider re-printing nose cone, tail section and fin as solid 3D printed parts
