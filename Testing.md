@@ -9,3 +9,6 @@ This testing involved:
 
 [[https://user-images.githubusercontent.com/25494253/216793199-e2a4127d-a8fc-4e85-92c4-343a2b1a08ed.png | height=400px]]
 
+Issues found:
+1. the non-solid 3D printed parts allow water ingress to fill voids which adds to weight of sub, may need to consider re-printing nose cone, tail section and fin as solid 3D printed parts
+2. RF transceiver, while operating on a relatively low frequency (between 418MHz to 455MHz) only works to approx 250mm depth (in the pools chlorinated water)
