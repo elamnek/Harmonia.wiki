@@ -19,7 +19,9 @@ The pressure hulls fit together along with the air bag casing into a single unit
 
 [[https://user-images.githubusercontent.com/25494253/216792882-198a1cf2-1dcf-42e4-b26b-3a8627de4196.jpg | height=600px]]
 
-![IMG20230202141110](https://user-images.githubusercontent.com/25494253/216793330-6f6ad2c2-5e7f-43c5-ab32-8e02d0d409da.jpg)
+Name has been airbrushed on and custom stand constructed:
+
+[[https://user-images.githubusercontent.com/25494253/216793330-6f6ad2c2-5e7f-43c5-ab32-8e02d0d409da.jpg | height=400px]]
 
 
 
