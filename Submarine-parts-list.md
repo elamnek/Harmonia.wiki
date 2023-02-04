@@ -16,6 +16,9 @@ Clink on the part name to view the description in the supplier's website
 
 [push rod](https://core-electronics.com.au/6v-electric-push-rod-30mm-128n.html)
 
+[power meter](https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html)
+
+
 [inertial measurement unit](https://littlebirdelectronics.com.au/products/adafruit-9-dof-absolute-orientation-imu-fusion-breakout-bno055)
 
 [laser range finder](https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D)
