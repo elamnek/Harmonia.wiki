@@ -15,4 +15,4 @@ After an hour or so of testing, the water ingress issue with the 3D printed part
 
 Issues found:
 1. the non-solid 3D printed parts allow water ingress to fill voids which adds to weight of sub, may need to consider re-printing nose cone, tail section and fin as solid 3D printed parts
-2. RF transceiver, while operating on a relatively low frequency (between 418MHz to 455MHz) only works to approx 250mm depth (in the pools chlorinated water) - this will necessitate sub operating autonomously below this depth and all sensor data collected will need to be stored on the internal SD card and uploaded when the sub. is at or near the surface.
+2. RF transceiver, while operating on a relatively low frequency (434MHz) only works to approx 250mm depth (in the pools chlorinated water) - this will necessitate sub operating autonomously below this depth and all sensor data collected will need to be stored on the internal SD card and uploaded when the sub. is at or near the surface.
