@@ -10,5 +10,5 @@
 
 [Parts List](https://github.com/elamnek/Harmonia/wiki/Submarine-parts-list)
 
-[Harmonia II] (https://github.com/elamnek/Harmonia/wiki/Harmonia-II)
+[Harmonia II](https://github.com/elamnek/Harmonia/wiki/Harmonia-II)
 
