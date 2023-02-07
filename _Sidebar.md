@@ -4,7 +4,7 @@
 
 [Construction](https://github.com/elamnek/Harmonia/wiki/Submarine-construction)
 
-[Testing](https://github.com/elamnek/Harmonia/wiki/Testing)
+[Testing](https://github.com/elamnek/Harmonia/wiki/Testing-Log)
 
 [Wiring Diagrams](https://github.com/elamnek/Harmonia/wiki/Wiring-Diagrams)
 
