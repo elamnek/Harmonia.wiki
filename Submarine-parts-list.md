@@ -3,8 +3,10 @@
 
 
 
-[leak sensors x2](https://core-electronics.com.au/grove-water-sensor-seeed-studio.html)
+leak sensors x2
 
+[[https://user-images.githubusercontent.com/25494253/219213610-bf42c4e1-61c1-45a5-b4b1-a181bb1c1a77.png | height=100px]]
+https://core-electronics.com.au/grove-water-sensor-seeed-studio.html
 
 
 [power meter](https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html)
