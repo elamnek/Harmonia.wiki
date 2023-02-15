@@ -9,6 +9,7 @@ https://core-electronics.com.au/grove-water-sensor-seeed-studio.html
 
 
 Power meter
+
 [[https://user-images.githubusercontent.com/25494253/219214364-b324c113-e1fe-4750-8ed1-94ed746db706.png | height=100px]]
 https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
 
