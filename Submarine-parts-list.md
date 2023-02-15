@@ -24,7 +24,10 @@ Laser range finder
 [[https://user-images.githubusercontent.com/25494253/219214877-8a77452f-62ec-4c79-aad7-7c82d3522877.png | height=100px]]
 https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D
 
-[external pressure sensor](https://bluerobotics.com/store/sensors-sonars-cameras/sensors/bar02-sensor-r1-rp/)
+External depth/pressure sensor
+
+[[https://user-images.githubusercontent.com/25494253/219215293-d200dea3-be98-4d1a-958f-a8d5a351b5f1.png | height=100px]]
+https://bluerobotics.com/store/sensors-sonars-cameras/sensors/bar02-sensor-r1-rp/
 
 Air bag pressure sensor
 
