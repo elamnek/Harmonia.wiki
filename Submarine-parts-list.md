@@ -1,20 +1,11 @@
-Clink on the part name to view the description in the supplier's website
+### Sensors
 
-[Arduino (Bluno) Mega](https://core-electronics.com.au/bluno-mega-2560-a-bluetooth-4-0-micro-controller-compatible-with-arduino-mega.html)
 
-[Arduino Leondardo](https://www.jaycar.com.au/duinotech-leonardo-tiny-atmega32u4-development-board/p/XC4431)
 
-[RF Transceiver](https://www.dfrobot.com/product-57.html)
-
-[SD card reader/writer](https://core-electronics.com.au/micro-sd-card-module-3-3-and-5v-compatible.html)
-
-[real time clock](https://core-electronics.com.au/gravity-i2c-sd2405-rtc-module.html)
 
 [leak sensors x2](https://core-electronics.com.au/grove-water-sensor-seeed-studio.html)
 
-[motor drivers x2](https://core-electronics.com.au/makerverse-motor-driver-2-channel.html)
 
-[push rod](https://core-electronics.com.au/6v-electric-push-rod-30mm-128n.html)
 
 [power meter](https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html)
 
@@ -29,5 +20,16 @@ Air bag pressure sensor
 
 [[https://user-images.githubusercontent.com/25494253/219156613-bffa37ea-1903-4fe1-8461-e54056ab150d.png | height=100px]]
 https://core-electronics.com.au/adafruit-mprls-ported-pressure-sensor-breakout-0-to-25-psi.html
+[Arduino (Bluno) Mega](https://core-electronics.com.au/bluno-mega-2560-a-bluetooth-4-0-micro-controller-compatible-with-arduino-mega.html)
 
+[Arduino Leondardo](https://www.jaycar.com.au/duinotech-leonardo-tiny-atmega32u4-development-board/p/XC4431)
 
+[RF Transceiver](https://www.dfrobot.com/product-57.html)
+
+[SD card reader/writer](https://core-electronics.com.au/micro-sd-card-module-3-3-and-5v-compatible.html)
+
+[real time clock](https://core-electronics.com.au/gravity-i2c-sd2405-rtc-module.html)
+
+[motor drivers x2](https://core-electronics.com.au/makerverse-motor-driver-2-channel.html)
+
+[push rod](https://core-electronics.com.au/6v-electric-push-rod-30mm-128n.html)
