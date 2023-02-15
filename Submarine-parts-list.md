@@ -39,6 +39,7 @@ Hall effect RPM sensor
 
 [[https://user-images.githubusercontent.com/25494253/219215803-dcabdc60-4229-4ff6-8d0e-25ea03d491cc.png | height=100px]]
 
+https://www.jaycar.com.au/ugn3503ua-hall-effect-sensor/p/ZD1902
 
 
 ### Processing and Control
