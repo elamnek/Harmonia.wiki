@@ -21,6 +21,7 @@ https://core-electronics.com.au/grove-water-sensor-seeed-studio.html
 Air bag pressure sensor
 
 [[https://user-images.githubusercontent.com/25494253/219156613-bffa37ea-1903-4fe1-8461-e54056ab150d.png | height=100px]]
+[[https://user-images.githubusercontent.com/25494253/219213997-79fc8e1b-c1eb-4ae7-be8d-02885b939ad0.png | height=100px]]
 https://core-electronics.com.au/adafruit-mprls-ported-pressure-sensor-breakout-0-to-25-psi.html
 
 ### Processing and Control
