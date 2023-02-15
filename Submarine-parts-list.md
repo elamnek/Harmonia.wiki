@@ -25,4 +25,9 @@ Clink on the part name to view the description in the supplier's website
 
 [external pressure sensor](https://bluerobotics.com/store/sensors-sonars-cameras/sensors/bar02-sensor-r1-rp/)
 
+air bag pressure sensor
+https://core-electronics.com.au/adafruit-mprls-ported-pressure-sensor-breakout-0-to-25-psi.html
+![image](https://user-images.githubusercontent.com/25494253/219156613-bffa37ea-1903-4fe1-8461-e54056ab150d.png)
+
+
 
