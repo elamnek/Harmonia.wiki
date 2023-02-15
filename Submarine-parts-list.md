@@ -33,6 +33,8 @@ https://core-electronics.com.au/adafruit-mprls-ported-pressure-sensor-breakout-0
 
 [real time clock](https://core-electronics.com.au/gravity-i2c-sd2405-rtc-module.html)
 
+### Powering and Actuation
+
 [motor drivers x2](https://core-electronics.com.au/makerverse-motor-driver-2-channel.html)
 
 [push rod](https://core-electronics.com.au/6v-electric-push-rod-30mm-128n.html)
