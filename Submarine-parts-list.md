@@ -1,54 +1,54 @@
-# Sensors
+## Sensors
 
 
 
-## Leak sensors x2
+### Leak sensors x2
 
 [[https://user-images.githubusercontent.com/25494253/219213610-bf42c4e1-61c1-45a5-b4b1-a181bb1c1a77.png | height=100px]]
 
 https://core-electronics.com.au/grove-water-sensor-seeed-studio.html
 
 
-Power meter
+### Power meter
 
 [[https://user-images.githubusercontent.com/25494253/219214364-b324c113-e1fe-4750-8ed1-94ed746db706.png | height=100px]]
 
 https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
 
 
-Inertial measurement unit
+### Inertial measurement unit
 
 [[https://user-images.githubusercontent.com/25494253/219214571-c7db58f1-f2a1-4822-92f9-625f703e5d3f.png | height=100px]]
 
 https://littlebirdelectronics.com.au/products/adafruit-9-dof-absolute-orientation-imu-fusion-breakout-bno055
 
-Laser range finder
+### Laser range finder
 
 [[https://user-images.githubusercontent.com/25494253/219214877-8a77452f-62ec-4c79-aad7-7c82d3522877.png | height=100px]]
 
 https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D
 
-External depth/pressure sensor
+### External depth/pressure sensor
 
 [[https://user-images.githubusercontent.com/25494253/219215293-d200dea3-be98-4d1a-958f-a8d5a351b5f1.png | height=100px]]
 
 https://bluerobotics.com/store/sensors-sonars-cameras/sensors/bar02-sensor-r1-rp/
 
-Air bag pressure sensor
+### Air bag pressure sensor
 
 [[https://user-images.githubusercontent.com/25494253/219213997-79fc8e1b-c1eb-4ae7-be8d-02885b939ad0.png | height=100px]]
 [[https://user-images.githubusercontent.com/25494253/219156613-bffa37ea-1903-4fe1-8461-e54056ab150d.png | height=100px]]
 
 https://core-electronics.com.au/adafruit-mprls-ported-pressure-sensor-breakout-0-to-25-psi.html
 
-Hall effect RPM sensor
+### Hall effect RPM sensor
 
 [[https://user-images.githubusercontent.com/25494253/219215803-dcabdc60-4229-4ff6-8d0e-25ea03d491cc.png | height=300px]]
 
 https://www.jaycar.com.au/ugn3503ua-hall-effect-sensor/p/ZD1902
 
 
-### Processing and Control
+## Processing and Control
 
 [Arduino (Bluno) Mega](https://core-electronics.com.au/bluno-mega-2560-a-bluetooth-4-0-micro-controller-compatible-with-arduino-mega.html)
 
@@ -60,7 +60,7 @@ https://www.jaycar.com.au/ugn3503ua-hall-effect-sensor/p/ZD1902
 
 [real time clock](https://core-electronics.com.au/gravity-i2c-sd2405-rtc-module.html)
 
-### Powering and Actuation
+## Powering and Actuation
 
 [motor drivers x2](https://core-electronics.com.au/makerverse-motor-driver-2-channel.html)
 
