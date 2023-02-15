@@ -14,7 +14,10 @@ Power meter
 https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
 
 
-[inertial measurement unit](https://littlebirdelectronics.com.au/products/adafruit-9-dof-absolute-orientation-imu-fusion-breakout-bno055)
+Inertial measurement unit
+
+[[https://user-images.githubusercontent.com/25494253/219214571-c7db58f1-f2a1-4822-92f9-625f703e5d3f.png | height=100px]]
+https://littlebirdelectronics.com.au/products/adafruit-9-dof-absolute-orientation-imu-fusion-breakout-bno055
 
 [laser range finder](https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D)
 
