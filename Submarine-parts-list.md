@@ -19,7 +19,10 @@ Inertial measurement unit
 [[https://user-images.githubusercontent.com/25494253/219214571-c7db58f1-f2a1-4822-92f9-625f703e5d3f.png | height=100px]]
 https://littlebirdelectronics.com.au/products/adafruit-9-dof-absolute-orientation-imu-fusion-breakout-bno055
 
-[laser range finder](https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D)
+Laser range finder
+
+[[https://user-images.githubusercontent.com/25494253/219214877-8a77452f-62ec-4c79-aad7-7c82d3522877.png | height=100px]]
+https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D
 
 [external pressure sensor](https://bluerobotics.com/store/sensors-sonars-cameras/sensors/bar02-sensor-r1-rp/)
 
