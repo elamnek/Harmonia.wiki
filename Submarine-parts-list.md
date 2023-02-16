@@ -46,6 +46,8 @@ https://www.jaycar.com.au/ugn3503ua-hall-effect-sensor/p/ZD1902
 
 ### Laser range finder
 
+Used to measure distance from end of test tank to sub (sub will have small rod connected to fin with reflector at top). The reflector will be above the water surface.
+
 [[https://user-images.githubusercontent.com/25494253/219214877-8a77452f-62ec-4c79-aad7-7c82d3522877.png | height=100px]]
 
 https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D
@@ -56,7 +58,7 @@ The range finder is connected to an ESP8266 D1 mini uC along with a real time cl
 
 https://core-electronics.com.au/adafruit-pcf8523-real-time-clock-assembled-breakout-board.html
 
-
+Another ESP8266 D1 mini uC is connected to the remote laptop and using wifi + udp the range finder will send range/rtc data to remote software where it will be matched with data coming from the sub.
 
 
 ## Processing and Control
