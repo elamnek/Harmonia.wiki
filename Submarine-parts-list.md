@@ -1,4 +1,4 @@
-## Sensors
+## Sensors (Sub)
 
 
 
@@ -22,12 +22,6 @@ https://core-electronics.com.au/gravity-i2c-digital-wattmeter.html
 
 https://littlebirdelectronics.com.au/products/adafruit-9-dof-absolute-orientation-imu-fusion-breakout-bno055
 
-### Laser range finder
-
-[[https://user-images.githubusercontent.com/25494253/219214877-8a77452f-62ec-4c79-aad7-7c82d3522877.png | height=100px]]
-
-https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D
-
 ### External depth/pressure sensor
 
 [[https://user-images.githubusercontent.com/25494253/219215293-d200dea3-be98-4d1a-958f-a8d5a351b5f1.png | height=100px]]
@@ -46,6 +40,23 @@ https://core-electronics.com.au/adafruit-mprls-ported-pressure-sensor-breakout-0
 [[https://user-images.githubusercontent.com/25494253/219215803-dcabdc60-4229-4ff6-8d0e-25ea03d491cc.png | height=200px]]
 
 https://www.jaycar.com.au/ugn3503ua-hall-effect-sensor/p/ZD1902
+
+
+## Sensors (External)
+
+### Laser range finder
+
+[[https://user-images.githubusercontent.com/25494253/219214877-8a77452f-62ec-4c79-aad7-7c82d3522877.png | height=100px]]
+
+https://au.mouser.com/ProductDetail/DFRobot/SEN0366?qs=DPoM0jnrROUFbb4%2FJEBWmw%3D%3D
+
+The range finder is connected to an ESP8266 D1 mini uC along with a real time clock:
+
+[[https://user-images.githubusercontent.com/25494253/219488221-8fd6fc7d-bf29-43d4-aa6f-86f74fa89906.png | height=100px]]
+
+https://core-electronics.com.au/adafruit-pcf8523-real-time-clock-assembled-breakout-board.html
+
+
 
 
 ## Processing and Control
