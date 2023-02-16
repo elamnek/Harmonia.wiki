@@ -46,7 +46,7 @@ https://www.jaycar.com.au/ugn3503ua-hall-effect-sensor/p/ZD1902
 
 ### Laser range finder
 
-Used to measure distance from end of test tank to sub (sub will have small rod connected to fin with reflector at top). The reflector will be above the water surface.
+This system is currently being configured. The idea is that distance measurements taken above water, to a reflector attached to a rod protruding from the top of the sub, can be used to validate the on-board IMU accelerometer measurements. An infra red range finder, with a built in laser positioning red dot will be used to measure distance from end of test tank to sub. Each measurement will paired with a real time datetime stamp so that the distance data can be synchronized to the data collected on board the sub.
 
 [[https://user-images.githubusercontent.com/25494253/219214877-8a77452f-62ec-4c79-aad7-7c82d3522877.png | height=100px]]
 
