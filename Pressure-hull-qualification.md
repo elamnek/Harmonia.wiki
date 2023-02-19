@@ -4,7 +4,7 @@ It was found that selecting the correct o-ring for the end cap seals, is critica
 
 [[https://user-images.githubusercontent.com/25494253/219934809-c327d604-b83f-4767-a814-fa0e1ef53723.png | height=200px]]
 
-[[https://user-images.githubusercontent.com/25494253/219935053-853556d5-95d5-4b61-94f1-b623844870f8.png | height=400px]]
+[[https://user-images.githubusercontent.com/25494253/219935053-853556d5-95d5-4b61-94f1-b623844870f8.png | width=400px]]
 
 
 
