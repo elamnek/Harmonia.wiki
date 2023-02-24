@@ -8,6 +8,7 @@
 * [Pressure hull qualification](https://github.com/elamnek/Harmonia/wiki/Pressure-hull-qualification)
 * [28/01/2023](https://github.com/elamnek/Harmonia/wiki/Testing-28-01-2023)
 * [06/02/2023](https://github.com/elamnek/Harmonia/wiki/Testing-06-02-2023)
+* [23/02/2023](https://github.com/elamnek/Harmonia/wiki/Testing-23-02-2023)
 
 [Wiring Diagrams](https://github.com/elamnek/Harmonia/wiki/Wiring-Diagrams)
 
