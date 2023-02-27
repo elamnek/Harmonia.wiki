@@ -4,4 +4,4 @@ Harmonia is 1.2m long and is based on a submarine kit developed for the [Subs in
 
 A ground up control system is being developed for the on-board microcontroller using C++ in Visual Studio with the vMicro plugin. This will be supported by desktop control software (written in C#) that will both send control commands to the submarine as well as receive the sensor data in real time via the RF transceiver. The received data will be inserted into a PostgreSQL database with Timescale plugin. The entire system forms part of a digital twin environment that is being developed and tested as part of the research project.
 
-[[https://user-images.githubusercontent.com/25494253/210119342-586aaa83-51d0-4d38-9862-64524e6e1410.png | width=500px]]
+[[https://user-images.githubusercontent.com/25494253/210119342-586aaa83-51d0-4d38-9862-64524e6e1410.png | width=350px]]
