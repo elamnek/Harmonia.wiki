@@ -24,4 +24,10 @@ Name has been airbrushed on and custom stand constructed:
 [[https://user-images.githubusercontent.com/25494253/216793330-6f6ad2c2-5e7f-43c5-ab32-8e02d0d409da.jpg | height=400px]]
 
 
+Harmonia I resting in between testing:
+
+![image](https://user-images.githubusercontent.com/25494253/221800469-8417e481-741e-4072-99a1-ce7912b8ea09.png)
+
+
+
 
