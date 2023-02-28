@@ -10,5 +10,6 @@ The following is a list of data collected by Harmonia I (at 1Hz):
 
 
 
+The following diagram shows a high-level Digital Twin architecture:
 
-[[https://user-images.githubusercontent.com/25494253/210119342-586aaa83-51d0-4d38-9862-64524e6e1410.png | width=350px]]
+[[https://user-images.githubusercontent.com/25494253/210119342-586aaa83-51d0-4d38-9862-64524e6e1410.png | width=250px]]
