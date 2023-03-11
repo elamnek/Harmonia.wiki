@@ -4,4 +4,4 @@ A manual operation mode will allow the Harmonia to be controlled via user direct
 
 The test facility for Harmonia I will be the University of Adelaide hydraulics lab which includes a 30m flume and a 10m flume.
 
-![IMG20230309135931](https://user-images.githubusercontent.com/25494253/224512090-399225b6-75fa-46a5-afda-948e994b1826.jpg)
+[[https://user-images.githubusercontent.com/25494253/224512090-399225b6-75fa-46a5-afda-948e994b1826.jpg | width=500px]]
