@@ -1,4 +1,6 @@
-It was found that selecting the correct o-ring for the end cap seals, is critical to waterproofing the pressure hull of a model submarine. Significant testing was carried out on the Harmonia pressure hull to ensure that the o-ring seal (as well as the seals around end cap penetrations) were watertight. More to come...
+It was found that selecting the correct o-ring for the end cap seals, is critical to waterproofing the pressure hull of a model submarine. Significant testing was carried out on the Harmonia pressure hull to ensure that the o-ring seal (as well as the seals around end cap penetrations) were watertight.
+
+The image below shows the dimesions of the enmd cap channel that holds the o-ring in place
 
 [[https://user-images.githubusercontent.com/25494253/219935599-f79fe5ec-2979-4348-90a2-18ac6c223891.png | height=200px]]
 
