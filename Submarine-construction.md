@@ -1,8 +1,10 @@
 
 
-The submarine model is based on a Subs in Schools kit. The STL files and build manual have been provided for download (with permission from REA) in the following project:
+The submarine model is based on a Subs in Schools kit. The 3D printable STL files and build manual using for Harmonia I have been provided for download (with permission from REA) in the following project:
 
 https://github.com/elamnek/HarmoniaSTL
+
+Note the build manual covers the stock standard kit build. Our project has added a lot of extra components and changed a lot of the internal sub-systems.
 
 The following shows basic elements of the kit along with some of the new components we have added (Arduino Mega, push-rod to move battery, peristaltic pump):
 
