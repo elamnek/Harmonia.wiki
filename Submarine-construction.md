@@ -1,6 +1,6 @@
 
 
-The submarine model is based on a Subs in Schools kit. The 3D printable STL files and build manual using for Harmonia I have been provided for download (with permission from REA) in the following project:
+The submarine model is based on a Subs in Schools kit based on a their 2019 design sub. The 3D printable STL files and build manual using for Harmonia I have been provided for download (with permission from REA) in the following project:
 
 https://github.com/elamnek/HarmoniaSTL
 
